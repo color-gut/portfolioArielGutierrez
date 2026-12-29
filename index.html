@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es" >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--link conecta nuestro HTML con otro archivo. se diferencia de <a> en el sentido de que link usa solo lo que esta en la página y <a> se puede usar links externos-->
+    <link rel="stylesheet" href="./src/style.css">
+</head>
+<body class="bg-white text-black dark:bg-black dark:text-white">
+    <!-- Header: encabezado -->
+     
+    <header>
+        <!-- identifica exactamente la zona de navegación. -->
+        <nav>
+            <!--href: va a hacernos ir a la seccion donde vamos a ir-->
+            <a href="#presentacion">Presentación</a>   
+            <a href="#conocimientos">Conocimientos </a>
+            <a href="#proyectos">Proyectos</a>
+            <!--boton para cambiar en este caso como agregamos tailwind de blanco a negro o viceversa-->
+            <button class="bg-blue-600 text-white hover:bg-violet-700" id="cambiar-tema">
+    Cambiar tema
+</button>
+        </nav>
+    </header>
+        
+        <!--contenido principal de la página-->
+        <main>
+            <!--id: va a hacernos ir a la seccion donde queremos ir-->
+             
+            <section id="presentacion">
+                <!-- encabezado principal de página y más importante -->
+                <h1 class="text-3xl font-bold">ARIEL GUTIERREZ.</h1>
+                <!-- H2: subtitulos -->
+                <h2>Desarrollador Fullstack</h2>
+                <!-- p: parrafo -->
+                <p>Soy desarrollador y me interesa crear soluciones digitales para comercios</p>
+            </section>
+            
+
+            <section id="conocimientos">
+                
+                <h2>Mis conocimientos</h2>
+                <div>
+                    <h3>Desarrollo web</h3>
+                    <p>HTML,CSS,JavaScript,React,Webform C#</p>
+                </div>
+    
+            </section>
+            
+            <section id="proyectos">
+                <div class="tarjeta">
+                    <h3>Ritz calzados</h3>
+                    <p>Tecnologias: Webform C#</p>
+                    <p>Descripcion: desarrollo de un sitio web para una tienda de calzados, con catálogo de productos y presentación comercial.</p>
+                    <a href="https://ritzcalzados.runasp.net/inicio.aspx#novedades">
+                        Ver proyecto
+                    </a>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Optica Clausner</h3>
+                    <p>Tecnologias: JavaScript</p>
+                    <p>Descripción: Desarrollo de un motor lógico para gestionar turnos y servicios</p>
+                    <a href="https://github.com/color-gut/mi-proyecto-turnos">
+                        Ver proyecto
+                    </a>
+
+
+                </div>
+
+            </section>
+            
+        </main>
+    
+        
+
+        <script type="module" src="/src/main.js"></script>
+        
+</body>
+</html>
