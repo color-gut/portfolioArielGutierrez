@@ -3,71 +3,113 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>PortfolioArielGutierrez</title>
     <!--link conecta nuestro HTML con otro archivo. se diferencia de <a> en el sentido de que link usa solo lo que esta en la página y <a> se puede usar links externos-->
     <link rel="stylesheet" href="./src/style.css">
 </head>
-<body class="bg-white text-black dark:bg-black dark:text-white">
+<body>
     <!-- Header: encabezado -->
      
-    <header>
+    <header id="encabezado-principal">
+
         <!-- identifica exactamente la zona de navegación. -->
-        <nav>
+        <nav class="flex flex-col items-center gap-4 md:flex-row md:justify-between">
             <!--href: va a hacernos ir a la seccion donde vamos a ir-->
-            <a href="#presentacion">Presentación</a>   
-            <a href="#conocimientos">Conocimientos </a>
-            <a href="#proyectos">Proyectos</a>
-            <!--boton para cambiar en este caso como agregamos tailwind de blanco a negro o viceversa-->
-            <button class="bg-blue-600 text-white hover:bg-violet-700" id="cambiar-tema">
-    Cambiar tema
-</button>
+            <!--loading="lazy" Implementa la carga perezosa nativa. La imagen no se descargará de internet hasta que el usuario haga desplazamiento (scroll) 
+            y se acerque a ella, optimizando la velocidad del sitio.-->
+            <a href="#inicio">
+                <img src="imagenes/colorGut.png" alt="Color Gut" class="w-24 h-24 object-contain">
+            </a>
+            
+            <ul class="flex flex-col items-center gap-4 md:flex-row">
+                <li><a href="#presentacion">Presentación</a></li>
+                <li><a href="#conocimientos">Conocimientos</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+            </ul>
         </nav>
     </header>
         
         <!--contenido principal de la página-->
-        <main>
+        <main id="inicio">
             <!--id: va a hacernos ir a la seccion donde queremos ir-->
-             
             <section id="presentacion">
+
                 <!-- encabezado principal de página y más importante -->
-                <h1 class="text-3xl font-bold">ARIEL GUTIERREZ.</h1>
+                <h1>ARIEL GUTIERREZ.</h1>
                 <!-- H2: subtitulos -->
                 <h2>Desarrollador Fullstack</h2>
                 <!-- p: parrafo -->
-                <p>Soy desarrollador y me interesa crear soluciones digitales para comercios</p>
+                <p>Soy desarrollador y me interesa crear soluciones digitales para comercios.</p>
             </section>
+
             
+        <section id="sobre-mi">
+
+            <img src="imagenes/cv.png"
+                 alt="Fotografía de Ariel Gutierrez">
+
+            <div class="sobre-mi-contenido">
+                <h2>Sobre mí</h2>
+
+                <p>
+                    Me interesa el desarrollo de <strong>soluciones digitales</strong>
+                    orientadas a comercios y emprendimientos.
+                    Me enfoco en crear sitios web y tiendas online que permitan
+                    presentar productos, mejorar su visibilidad en internet
+                    y facilitar el contacto con potenciales clientes.
+                </p>
+
+                <p>
+                    Disfruto investigar, aprender nuevas tecnologías y desarrollar
+                    herramientas que respondan a necesidades reales.
+                </p>
+    </div>
+
+</section>
+
 
             <section id="conocimientos">
                 
                 <h2>Mis conocimientos</h2>
                 <div>
                     <h3>Desarrollo web</h3>
-                    <p>HTML,CSS,JavaScript,React,Webform C#</p>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>React</li>
+                        <li>Webform C#</li>
+                    </ul>
                 </div>
-    
             </section>
             
+            
             <section id="proyectos">
-                <div class="tarjeta">
-                    <h3>Ritz calzados</h3>
-                    <p>Tecnologias: Webform C#</p>
+                <h2>Mis proyectos</h2>
+                <article class="tarjeta">
+                    <h3>Ritz Calzados</h3>
+                    <figure>
+                        <img src="imagenes/Ritz Calzados.png" alt="Página principal de Ritz Calzados"  width="400" height="400">
+                        <figcaption>Página principal de Ritz Calzados</figcaption>
+                    </figure>
+                    
+                    <p>Tecnologías: <strong>Webform C#</strong></p>
                     <p>Descripcion: desarrollo de un sitio web para una tienda de calzados, con catálogo de productos y presentación comercial.</p>
                     <a href="https://ritzcalzados.runasp.net/inicio.aspx#novedades">
                         Ver proyecto
                     </a>
-                </div>
+                </article>
 
-                <div class="tarjeta">
-                    <h3>Optica Clausner</h3>
-                    <p>Tecnologias: JavaScript</p>
+                <article class="tarjeta">
+                    <h3>Óptica Clausner</h3>
+                    <p>Tecnologías: <strong>javascript</strong></p>
                     <p>Descripción: Desarrollo de un motor lógico para gestionar turnos y servicios</p>
                     <a href="https://github.com/color-gut/mi-proyecto-turnos">
                         Ver proyecto
                     </a>
 
-
-                </div>
+                </article>
+                
 
             </section>
             
@@ -77,5 +119,15 @@
 
         <script type="module" src="/src/main.js"></script>
         
+        
+
+        <footer>
+            <p>&copy; Color Gut. Marca personal</p>
+            <address>
+                Contacto: <a href="mailto:arielgsebastian1@gmail.com">arielgsebastian1@gmail.com</a>
+            </address>
+        </footer>
+
+     
 </body>
 </html>

@@ -1,3 +1,47 @@
 @import "tailwindcss";
 
-@custom-variant dark (&:where(.dark, .dark *));
+/* =====================================
+   1. CONFIGURACIÓN GENERAL
+===================================== */
+
+/* Aplicamos estas reglas a todos los elementos */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Configuración general del documento */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Configuración del cuerpo de la página */
+body {
+    font-family: "Roboto", sans-serif;
+    min-height: 100vh;
+    line-height: 1.6;
+    color: white;
+
+    background: linear-gradient(
+        135deg,
+         #0f0c29,
+         #302b63,
+         #24243e
+    );
+}
+
+/* Configuración general de las imágenes */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Configuración de los párrafos */
+p {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
